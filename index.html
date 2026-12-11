@@ -204,11 +204,11 @@ document.getElementById("g-input").addEventListener("keydown", e=>{ if(e.key==="
 const DATA = {
   "meta": {
     "asof": {
-      "cpi": "Oct 2026",
+      "cpi": "Nov 2026",
       "jobs": "Nov 2026",
       "pce": "Oct 2026"
     },
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "note": "Auto-generated from FRED",
     "next": {
       "cpi": {
@@ -240,24 +240,23 @@ const DATA = {
     "bias": "Hike odds fading · on hold through summer"
   },
   "nl": {
-    "tn": 5.77,
-    "value": 5774.2,
+    "tn": 5.88,
+    "value": 5875.3,
     "zone": {
       "k": "am",
       "en": "Uncomfortable",
       "tc": "偏緊"
     },
     "walcl": 6.74,
-    "tga": 0.96,
-    "rrp": 0.3,
+    "tga": 0.87,
+    "rrp": 2.6,
     "sofrIorb": -24,
-    "spx": 7257,
+    "spx": 7258,
     "series": {
       "labels": [
         "Dec '16",
         "Dec '16",
         "Dec '16",
-        "Dec '16",
         "Jan '17",
         "Jan '17",
         "Jan '17",
@@ -775,10 +774,10 @@ const DATA = {
         "Nov '26",
         "Nov '26",
         "Nov '26",
+        "Dec '26",
         "Dec '26"
       ],
       "nl": [
-        3.92,
         3.98,
         3.77,
         3.75,
@@ -1299,10 +1298,10 @@ const DATA = {
         5.84,
         5.82,
         5.83,
-        5.77
+        5.77,
+        5.88
       ],
       "spx": [
-        null,
         2253,
         2265,
         2250,
@@ -1823,32 +1822,33 @@ const DATA = {
         7619,
         7324,
         7183,
-        7401
+        7401,
+        7258
       ]
     }
   },
   "cpi": {
     "headline": {
-      "yoy": 3.9,
-      "mom": 0.4,
-      "prevYoY": 3.7,
+      "yoy": 3.7,
+      "mom": -0.1,
+      "prevYoY": null,
       "consYoY": 3.7,
       "consMoM": 0.6,
-      "ann3m": 5.7,
-      "ann6m": 3.1
+      "ann3m": 3.7,
+      "ann6m": 1.9
     },
     "core": {
-      "yoy": 2.8,
-      "mom": 0.3,
-      "prevYoY": 2.6,
+      "yoy": 2.9,
+      "mom": 0.2,
+      "prevYoY": null,
       "consYoY": 2.7,
       "consMoM": 0.3,
-      "ann3m": 3.7,
-      "ann6m": 2.7
+      "ann3m": 3.6,
+      "ann6m": 2.8
     },
     "supercore": {
-      "yoy": null,
-      "mom": 0
+      "yoy": -0.1,
+      "mom": -0.1
     },
     "realWages": {
       "yoy": -0.8,
@@ -1858,71 +1858,71 @@ const DATA = {
       {
         "k": "Shelter",
         "tc": "居住",
-        "yoy": 3.4,
-        "mom": 0.3,
+        "yoy": 3.7,
+        "mom": 0.4,
         "n": ""
       },
       {
         "k": "Energy",
         "tc": "能源",
-        "yoy": 19.9,
-        "mom": 0.7,
+        "yoy": 13.9,
+        "mom": -4.6,
         "n": ""
       },
       {
         "k": "Food",
         "tc": "食品",
-        "yoy": 2.9,
+        "yoy": 3.4,
         "mom": 0.5,
         "n": ""
       },
       {
         "k": "Core goods",
         "tc": "核心商品",
-        "yoy": 0.6,
-        "mom": 0.2,
+        "yoy": 0.7,
+        "mom": -0.1,
         "n": ""
       },
       {
         "k": "Core services",
         "tc": "核心服務",
-        "yoy": 3.5,
+        "yoy": 3.6,
         "mom": 0.3,
         "n": ""
       }
     ],
     "alt": {
-      "trimmedMean": 2.9,
-      "sticky": 3.1,
-      "flexible": 1.2,
-      "median": 2.8
+      "trimmedMean": 3,
+      "sticky": 3.2,
+      "flexible": 1.4,
+      "median": 3
     },
     "tableA": {
       "months": [
-        "Aug '26",
         "Sep '26",
-        "Oct '26"
+        "Oct '26",
+        "Nov '26"
       ],
       "rows": [
         {
           "k": "All items",
           "tc": "所有項目",
           "i": 0,
-          "yoy": null,
+          "yoy": 3.7,
           "m": [
-            0.4,
             0.6,
-            0.4
+            0.4,
+            -0.1
           ]
         },
         {
           "k": "Food",
           "tc": "食品",
           "i": 1,
-          "yoy": null,
+          "yoy": 3.4,
           "m": [
-            0.1,
             0,
+            0.5,
             0.5
           ]
         },
@@ -1930,130 +1930,130 @@ const DATA = {
           "k": "Food at home",
           "tc": "居家食品",
           "i": 2,
-          "yoy": null,
+          "yoy": 3.1,
           "m": [
-            0,
             -0.1,
-            0.4
+            0.4,
+            0.6
           ]
         },
         {
           "k": "Food away from home",
           "tc": "外出用餐",
           "i": 2,
-          "yoy": null,
+          "yoy": 3.9,
           "m": [
-            0.3,
             0.2,
-            0.5
+            0.5,
+            0.3
           ]
         },
         {
           "k": "Energy",
           "tc": "能源",
           "i": 1,
-          "yoy": null,
+          "yoy": 13.9,
           "m": [
-            2.1,
             5.2,
-            0.7
+            0.7,
+            -4.6
           ]
         },
         {
           "k": "Energy commodities",
           "tc": "能源商品",
           "i": 2,
-          "yoy": null,
+          "yoy": 23.8,
           "m": [
-            4.2,
             9.3,
-            0.8
+            0.8,
+            -8.1
           ]
         },
         {
           "k": "Gasoline (all types)",
           "tc": "汽油（全類型）",
           "i": 3,
-          "yoy": 37.4,
+          "yoy": 22.2,
           "m": [
-            3.9,
             9.1,
-            1
+            1,
+            -8.6
           ]
         },
         {
           "k": "Fuel oil & other fuels",
           "tc": "燃油及其他燃料",
           "i": 3,
-          "yoy": null,
+          "yoy": 35.3,
           "m": [
-            6.8,
             10.2,
-            2.4
+            2.4,
+            -7.5
           ]
         },
         {
           "k": "Energy services",
           "tc": "能源服務",
           "i": 2,
-          "yoy": null,
+          "yoy": 3.7,
           "m": [
-            -0.4,
             0.1,
-            0.6
+            0.6,
+            0.2
           ]
         },
         {
           "k": "Electricity",
           "tc": "電力",
           "i": 3,
-          "yoy": null,
+          "yoy": 3.7,
           "m": [
-            -0.2,
             0.2,
-            0.9
+            0.9,
+            0.7
           ]
         },
         {
           "k": "Utility (piped) gas",
           "tc": "管道燃氣",
           "i": 3,
-          "yoy": null,
+          "yoy": 3.5,
           "m": [
-            -1.1,
             -0.3,
-            -0.8
+            -0.8,
+            -1.7
           ]
         },
         {
           "k": "All items less food & energy",
           "tc": "核心（扣除食品能源）",
           "i": 1,
-          "yoy": null,
+          "yoy": 2.9,
           "m": [
             0.3,
             0.3,
-            0.3
+            0.2
           ]
         },
         {
           "k": "Commodities less food & energy",
           "tc": "核心商品",
           "i": 2,
-          "yoy": null,
+          "yoy": 0.7,
           "m": [
-            0.1,
             0.3,
-            0.2
+            0.2,
+            -0.1
           ]
         },
         {
           "k": "New vehicles",
           "tc": "新車",
           "i": 3,
-          "yoy": 0.7,
+          "yoy": 0.8,
           "m": [
-            0.3,
+            0.2,
             0.2,
             0.2
           ]
@@ -2062,43 +2062,43 @@ const DATA = {
           "k": "Used cars and trucks",
           "tc": "二手車",
           "i": 3,
-          "yoy": -3.3,
+          "yoy": -4.9,
           "m": [
-            0.4,
             0.7,
-            -1.2
+            -1.2,
+            -1.6
           ]
         },
         {
           "k": "Apparel",
           "tc": "服飾",
           "i": 3,
-          "yoy": null,
+          "yoy": 3.8,
           "m": [
-            0,
             0.3,
-            0.1
+            0.1,
+            -0.1
           ]
         },
         {
           "k": "Medical care commodities",
           "tc": "醫療商品",
           "i": 3,
-          "yoy": null,
+          "yoy": -2.6,
           "m": [
-            -0.2,
             -0.7,
-            0.5
+            0.5,
+            0.4
           ]
         },
         {
           "k": "Services less energy services",
           "tc": "核心服務",
           "i": 2,
-          "yoy": null,
+          "yoy": 3.6,
           "m": [
-            0.3,
             0.4,
+            0.3,
             0.3
           ]
         },
@@ -2106,40 +2106,39 @@ const DATA = {
           "k": "Shelter",
           "tc": "居住",
           "i": 3,
-          "yoy": null,
+          "yoy": 3.7,
           "m": [
-            0.3,
             0.4,
-            0.3
+            0.3,
+            0.4
           ]
         },
         {
           "k": "Transportation services",
           "tc": "運輸服務",
           "i": 3,
-          "yoy": null,
+          "yoy": 4.3,
           "m": [
-            0.5,
             0.6,
-            0.8
+            0.8,
+            0.3
           ]
         },
         {
           "k": "Medical care services",
           "tc": "醫療服務",
           "i": 3,
-          "yoy": null,
+          "yoy": 2.5,
           "m": [
-            -0.2,
             0.3,
-            0.3
+            0.3,
+            -0.1
           ]
         }
       ]
     },
     "series": {
       "labels": [
-        "Apr '25",
         "May '25",
         "Jun '25",
         "Jul '25",
@@ -2156,10 +2155,10 @@ const DATA = {
         "Jul '26",
         "Aug '26",
         "Sep '26",
-        "Oct '26"
+        "Oct '26",
+        "Nov '26"
       ],
       "headline": [
-        2.3,
         2.4,
         2.7,
         2.7,
@@ -2176,10 +2175,10 @@ const DATA = {
         3.4,
         3.4,
         3.7,
-        null
+        null,
+        3.7
       ],
       "core": [
-        2.8,
         2.8,
         2.9,
         3.1,
@@ -2196,7 +2195,8 @@ const DATA = {
         2.5,
         2.4,
         2.6,
-        null
+        null,
+        2.9
       ]
     }
   },
@@ -2664,7 +2664,7 @@ const DATA = {
       "saar": 4.3
     },
     "nowcast": {
-      "coreNext": 2.9
+      "coreNext": 3
     },
     "series": {
       "labels": [
